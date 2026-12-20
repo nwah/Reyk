@@ -92,12 +92,18 @@
         line-height: 1rem;
       }
 
-      .tags strong {
+      .tags strong,
+      .tags .download {
         color: white;
         background: black;
         font-size: 0.875em;
         font-weight: 700;
         text-transform: uppercase;
+      }
+
+      .tags .download:hover {
+        color: black;
+        background: white;
       }
 
     .container {
@@ -307,8 +313,8 @@
     <div class="container">
       <h1>Reyk</h1>
       <div class="tags">
-        <strong>Version 1.000</strong>
         <span>A hardy sans-serif variable font from <a href="http://noahburney.net">Noah Burney</a></span>
+        <a class="download" href="https://github.com/nwah/Reyk">Download</a>
       </div>
     </div>
   </header>
