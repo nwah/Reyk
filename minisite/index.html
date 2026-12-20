@@ -1,0 +1,504 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reyk &mdash; variable font by Noah Burney</title>
+  <style>
+    @font-face {
+      font-family: Reyk;
+      src: url('Reyk-VF.woff2') format('woff2');
+      font-weight: 100 900;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    *:focus {
+      outline-style: dotted;
+      outline-color: black;
+      outline-offset: 4px;
+      outline-width: 1px;
+    }
+
+    ::selection {
+      color: white;
+      background: black;
+    }
+
+    html {
+      font-size: 16px;
+      font-family: Reyk;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    @media screen and (max-width: 640px) {
+      html { font-size: 12px;  }
+    }
+
+    @media screen and (max-width: 320px) {
+      html { font-size: 8px;  }
+    }
+
+    body { margin: 0; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px dotted black;
+    }
+
+    h1,h2,h3 {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 264px;
+      line-height: 1;
+      text-indent: -0.063em;
+      padding: 6rem 0 7rem;
+    }
+
+    input,
+    button {
+      margin: 0 1rem 0 0.5rem;
+    }
+
+    header {
+      position: relative;
+      border-bottom: 1px solid black;
+    }
+
+    header .tags {
+      bottom: -1rem;
+    }
+
+    .tags {
+      left: 0;
+      position: absolute;
+      display: flex;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+      .tags > * {
+        padding: 0.5rem 0.75rem;
+        margin-right: 1rem;
+        background: white;
+        border: 1px solid black;
+        line-height: 1rem;
+      }
+
+      .tags strong {
+        color: white;
+        background: black;
+        font-size: 0.875em;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+    .container {
+      margin: 0 auto;
+      width: 80vw;
+      max-width: 76rem;
+      position: relative;
+    }
+
+    .sample {
+      margin: 6rem 0;
+    }
+
+    .volcanoes {
+      font-size: 48px;
+      font-weight: 300;
+    }
+
+    .road-signs {
+      font-size: 64px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .ingredients {
+      font-size: 120px;
+      font-weight: 100;
+      font-variation-settings: "slnt" -9;
+    }
+
+    .buttons {
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+      @media screen and (max-width: 600px) {
+        .buttons { font-size: 16px; }
+      }
+
+      .buttons > .button {
+        display: inline-block;
+        padding: 0.25rem 1rem;
+        margin: 0 1rem 1rem 0;
+        border: 2px solid black;
+        white-space: nowrap;
+      }
+
+      .buttons > .button.primary {
+        background: black;
+        color: white;
+      }
+
+      .buttons > .button.rounded {
+        border-radius: 4px;
+      }
+
+      .buttons > .button.pill {
+        border-radius: 100px;
+      }
+
+      .buttons > .button.all-caps {
+        text-transform: uppercase;
+      }
+
+    .cities {
+      font-size: 96px;
+    }
+
+    .paragraphs {
+      font-size: 14px;
+      line-height: 1.4;
+      column-count: 2;
+      column-gap: 4rem;
+    }
+
+    @media screen and (max-width: 640px) {
+      .paragraphs { column-count: 1;  }
+    }
+
+      .paragraphs > div {
+        break-inside: avoid;
+        margin-bottom: 2rem;
+      }
+
+    .cities > div:nth-child(1) { font-weight: 100; }
+    .cities > div:nth-child(2) { font-weight: 300; }
+    .cities > div:nth-child(3) { font-weight: 400; }
+    .cities > div:nth-child(4) { font-weight: 600; }
+    .cities > div:nth-child(5) { font-weight: 700; }
+    .cities > div:nth-child(6) { font-weight: 800; }
+    .cities > div:nth-child(7) { font-weight: 900; }
+
+    .glyphset,
+    .test-drive {
+      border-top: 1px solid black;
+    }
+
+    .glyphset .tags,
+    .test-drive .tags {
+      top: -1rem;
+    }
+
+    .glyphset .container {
+      padding: 6rem 0;
+    }
+
+    .glyph-grid {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0;
+      margin-bottom: 3rem;
+      border-top: 1px solid black;
+      border-left: 1px solid black;
+    }
+
+      .glyph-grid > li {
+        font-size: 24px;
+        width: calc(100%/26);
+        padding: 1rem 0;
+        line-height: 1;
+        text-align: center;
+        list-style: none;
+        margin: 0;
+        border-bottom: 1px solid black;
+        border-right: 1px solid black;
+      }
+
+      @media screen and (max-width: 960px) {
+        .glyph-grid > li { width: calc(100%/18); }
+      }
+
+      @media screen and (max-width: 600px) {
+        .glyph-grid > li { width: calc(100%/12); }
+      }
+
+      @media screen and (max-width: 400px) {
+        .glyph-grid > li { width: calc(100%/6); }
+      }
+
+      #sampler {
+        padding: 6rem 0;
+      }
+
+      footer {
+        padding: 6rem 0;
+        border-top: 1px solid black;
+      }
+  </style>
+  <script src="vendor/fittext.js"></script>
+  <!-- Fontsampler -->
+  <script src="vendor/fontsampler.js"></script>
+  <script src="vendor/fontsampler-skin.js"></script>
+
+  <link rel="stylesheet" href="vendor/fontsampler-skin.css">
+  <style type="text/css">
+    .fsjs-skin .fsjs-block {
+      margin: 0;
+      margin-right: 1rem;
+      padding: 0;
+    }
+
+    .fsjs-skin .fsjs-block-tester {
+      margin-bottom: 3rem;
+    }
+
+    .fsjs-label-text {
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+
+    .dk-select {
+      font-size: 13px;
+    }
+
+    .fsjs-skin .dk-selected {
+      border-radius: 0;
+      padding: 0.25rem 0.5rem 0;
+    }
+
+    .fsjs-skin .dk-selected,
+    .fsjs-skin .dk-selected:after,
+    .fsjs-skin .dk-select-options {
+      border-color: black;
+    }
+
+    .fsjs-skin .dk-selected:before {
+      border-top-color: black;
+    }
+
+    .fsjs-skin .dk-selected:hover {
+      background: white;
+    }
+
+    .fsjs-skin .rangeSlider {
+      margin: 1rem 0;
+    }
+
+    .fsjs-skin .rangeSlider,
+    .fsjs-skin .rangeSlider__fill {
+      background-color: black;
+    }
+  </style>
+  <!-- /Fontsampler -->
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Reyk</h1>
+      <div class="tags">
+        <strong>Version 1.000</strong>
+        <span>A hardy sans-serif variable font from <a href="http://noahburney.net">Noah Burney</a></span>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="sample volcanoes" contenteditable spellcheck="false">
+        Nyiragongo Vesuvius Snæfellsjökull Rainier Fuji Sinabung Agung Merapi Etna Krafla Mayon Bromo Eyjafjallajökull Pacaya Taal Hekla St. Helens
+      </div>
+
+      <div class="sample road-signs" contenteditable spellcheck="false">
+        Stop • Elsőbbségadás • <span style="white-space:nowrap;">No&nbsp;U-Turn</span> • Ceda&nbsp;el&nbsp;Paso • Skrzyżowanie • Desvío
+      </div>
+
+      <div class="sample ingredients" contenteditable spellcheck="false">
+        butterscotch,<br/>
+        marshmallow,<br/>
+        raspberry.
+      </div>
+
+      <div class="sample buttons">
+        <span contenteditable spellcheck="false" class="button primary pill">Log In</span>
+        <span contenteditable spellcheck="false" class="button">Edit</span>
+        <span contenteditable spellcheck="false" class="button rounded all-caps">Download</span>
+        <span contenteditable spellcheck="false" class="button pill">Search</span>
+        <span contenteditable spellcheck="false" class="button primary pill">Buy Now</span>
+        <span contenteditable spellcheck="false" class="button">View Details</span>
+        <span contenteditable spellcheck="false" class="button rounded">Update</span>
+        <span contenteditable spellcheck="false" class="button primary all-caps">Apply</span>
+        <span contenteditable spellcheck="false" class="button pill">Start</span>
+        <span contenteditable spellcheck="false" class="button primary">Confirm</span>
+        <span contenteditable spellcheck="false" class="button primary">Share</span>
+        <span contenteditable spellcheck="false" class="button all-caps">Delete</span>
+        <span contenteditable spellcheck="false" class="button pill">Add</span>
+        <span contenteditable spellcheck="false" class="button primary all-caps">Create</span>
+        <span contenteditable spellcheck="false" class="button">Submit</span>
+        <span contenteditable spellcheck="false" class="button primary pill">Open</span>
+        <span contenteditable spellcheck="false" class="button rounded">Cancel</span>
+      </div>
+
+      <div class="sample cities">
+        <div contenteditable spellcheck="false">Berlin / Seoul /</div>
+        <div contenteditable spellcheck="false">Chicago / Lagos /</div>
+        <div contenteditable spellcheck="false">Mumbai / Zurich /</div>
+        <div contenteditable spellcheck="false">Tokyo / Paris /</div>
+        <div contenteditable spellcheck="false">Accra / New York /</div>
+        <div contenteditable spellcheck="false">Helsinki / Prague /</div>
+        <div contenteditable spellcheck="false">Reykjavík:</div>
+      </div>
+
+      <div class="sample paragraphs">
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> ist die Hauptstadt Islands und die am nördlichsten gelegene Hauptstadt der Welt (Breitengrad 64° 08' N, 269 Kilometer südlich des nördlichen Polarkreises). Die Stadt bildet mit einigen ländlichen Gebieten und etlichen Inseln die Gemeinde Reykjavíkurborg (isländisch „Stadt Reykjavík“). Reykjavíkurborg ist die mit Abstand größte Gemeinde in dem weitere sieben Gemeinden umfassenden Gemeindeverband Höfuðborgarsvæðið (wörtlich: „das Hauptstadtgebiet“ oder der „Hauptstadtbereich“). In diesem dichtbesiedelten Gemeindeverband lebten Ende 2010 insgesamt 202.341 Menschen.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> er höfuðborg Íslands, fjölmennasta sveitarfélag landsins og eina borgin. Þannig er Reykjavík efnahagsleg, menningarleg og stjórnmálaleg þungamiðja landsins. Í Reykjavík búa tæplega 140.000 manns (1. desember 2022), þar af eru um 11% innflytjendur. Íbúar höfuðborgarsvæðisins eru um 245 þúsund í sjö sveitarfélögum. Opinbert heiti sveitarfélagsins Reykjavíkur er Reykjavíkurborg.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> – stolica oraz największe miasto Islandii, położone w jej południowo- zachodniej części nad Zatoką Faxa, najbardziej wysunięta na północ stolica świata. Na północ od Reykjavíku w odległości 10 km góruje masyw Esja.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> er Islands hovedstad og største by, og godt over 60 % av landets 330 000 innbyggere bor i eller rundt Reykjavík. Byen ligger på en vestvendt halvøy på Islands sørvestlige kyst og er verdens nordligste hovedstad, beliggende på omtrent samme breddegrad som Steinkjer.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> Izland fővárosa, az ország legnagyobb városa és a világ legészakibb fővárosa. Elővárosaival együtt az ország népességének mintegy 60%-át tömöríti.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavik</strong> est la capitale de l'Islande. Elle se situe à environ 250 km au sud du cercle polaire arctique, ce qui en fait la capitale la plus septentrionale d'un État souverain (la capitale du Groenland, Nuuk, étant située quelques kilomètres plus au nord). Elle s'étale entre deux fjords, dans une zone comptant de nombreuses sources chaudes, le long d'une baie (vík en islandais). Elle est ainsi considérée comme la ville la « plus verte du monde » : on y compte environ 410 m2 d'espaces verts par habitant.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> is the capital and largest city of Iceland. It is located in southwestern Iceland, on the southern shore of Faxaflói bay. Its latitude is 64°08' N, making it the world's northernmost capital of a sovereign state. With a population of around 131,136 (and 233,034 in the Capital Region), it is the centre of Iceland's cultural, economic, and governmental activity, and is a popular tourist destination.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> je hlavní a největší město ostrovního státu Island. Leží při pobřeží zálivu Faxaflói v Atlantském oceánu na jihozápadě země. Město je se svou polohou 64° 08' severní šířky nejseverněji položeným hlavním městem světa a v rámci Evropy nejzápadnějším. Žije zde přibližně 136 tisíc obyvatel. Spolu s dalšími šesti městy však tvoří aglomeraci o velikosti přes 1000 km2, v níž žijí dvě třetiny veškerého islandského obyvatelstva. Je největším přístavem na ostrově, finančním centrem.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavík</strong> là thủ đô của Iceland, là thành phố lớn nhất của quốc gia này và có vĩ độ 64°08' vĩ Bắc, là thủ đô quốc gia có vĩ độ cao nhất thế giới. Thành phố này nằm ở Tây Nam Iceland, bên bờ vịnh Faxaflói. Với dân số hơn 117.000, đây là trung tâm của các hoạt động chính quyền, kinh tế của đảo quốc Iceland.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reiquiavique</strong> (em português) ou Reykjavík, é a capital da Islândia e, pela sua posição, é também a capital mais setentrional do mundo. Com uma população de cerca de 123 300 (e
+  mais de 216 940 na Região da Capital), é o coração da atividade cultural, econômica e governamental da Islândia, e um destino turístico popular. A cidade situa-se a 64° 04' de latitude norte, muito perto do círculo polar ártico, numa zona rica em gêiseres. Acredita-se que Reiquiavique seja o local do primeiro assentamento permanente na Islândia, que, segundo Ingólfur Arnarson, foi estabelecido no ano de 874. No entanto, até ao século XIX, ainda não havia desenvolvimento urbano na cidade. Reiquiavique foi oficialmente fundada em 1786 como centro comercial e cresceu de forma constante nas décadas seguintes, transformando-se em um centro regional e posteriormente nacional de comércio, população e atividades governamentais. Está entre as cidades mais limpas, organizadas, verdes e seguras do mundo.</div>
+
+        <div class="paragraph" contenteditable spellcheck="false"><strong>Reykjavik</strong>, İzlanda'nın başkenti. Yeryüzünde kutup bölgesine en yakın başkenttir. Önemli bir balıkçılık bölgesidir. İzlanda nüfusunun yarısı bu şehirde yaşar.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="glyphset">
+    <div class="container">
+      <div class="tags">
+        <strong>Glyphs</strong>
+      </div>
+
+      <h3>Basic Latin</h3>
+      <ul class="glyph-grid basic-latin"></ul>
+
+      <h3>Extended Latin</h3>
+      <ul class="glyph-grid extended-latin"></ul>
+
+      <h3>Numbers / Punctuation / Symbols</h3>
+      <ul class="glyph-grid numbers-punctuation-symbols"></ul>
+    </div>
+  </section>
+
+  <section class="test-drive">
+    <div class="container">
+      <div class="tags">
+        <strong>Test Drive</strong>
+      </div>
+      <div id="sampler">
+        Five big boxes jumped quickly to the zoo for an exciting vacation. A cozy fireplace kept my family warm, providing joy and happiness. Jazz quartets give back ample excitement and joy.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="credit">&copy; 2026 <a href="http://noahburney.net">Noah Burney</a></div>
+    </div>
+  </footer>
+
+  <script type="text/javascript">
+    const basic = ("ABCDEFGHIJKLMNOPQRSTUVWXYZ" + "abcdefghijklmnopqrstuvwxyz").split("")
+    const extended = "À Á Â Ã Ä Å Ā Ă Ą Ǎ Ǟ Ạ Ả Ấ Ầ Ẩ Ẫ Ậ Ắ Ằ Ẳ Ẵ Ặ Æ Ɓ Ḅ Ç Ć Ĉ Ċ Č Ð Ď Đ Ɗ Ḍ Ḓ È É Ê Ë Ē Ė Ę Ě Ə Ɛ Ȩ Ẹ Ẻ Ẽ Ế Ề Ể Ễ Ệ Ĝ Ğ Ġ Ģ Ǧ Ḡ Ĥ Ħ Ḥ Ì Í Î Ï Ĩ Ī Į İ Ǐ Ḯ Ỉ Ị Ĵ Ķ Ƙ Ĺ Ļ Ľ Ł Ḷ Ḽ Ḿ Ñ Ń Ņ Ň Ŋ Ɲ Ǹ Ṅ Ṇ Ṋ Ò Ó Ô Õ Ö Ø Ō Ő Ɔ Ơ Ǒ Ǿ Ȫ Ṍ Ṑ Ṓ Ọ Ỏ Ố Ồ Ổ Ỗ Ộ Ớ Ờ Ở Ỡ Ợ Œ Ŕ Ŗ Ř Ś Ŝ Ş Š Ș Ṣ ẞ Ţ Ť Ț Ṭ Ṱ Þ Ù Ú Û Ü Ũ Ū Ŭ Ů Ű Ų Ư Ụ Ủ Ứ Ừ Ử Ữ Ự Ŵ Ẁ Ẃ Ẅ Ý Ŷ Ÿ Ƴ Ỳ Ỵ Ỷ Ỹ Ź Ż Ž Ẓ Ĳ à á â ã ä å ā ă ą ǎ ǟ ạ ả ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ æ ɓ ḅ ç ć ĉ ċ č ð ď đ ɗ ḍ ḓ è é ê ë ē ė ę ě ȩ ə ɛ ẹ ẻ ẽ ế ề ể ễ ệ ƒ ĝ ğ ġ ģ ǧ ḡ ĥ ħ ḥ ì í î ï ĩ ī į ı ǐ ḯ ỉ ị ĵ ȷ ķ ƙ ĺ ļ ľ ł ḷ ḽ ḿ ñ ń ņ ň ŋ ǹ ɲ ṅ ṇ ṋ ò ó ô õ ö ø ō ő ơ ǒ ǿ ȫ ɔ ṍ ṑ ṓ ọ ỏ ố ồ ổ ỗ ộ ớ ờ ở ỡ ợ œ ŕ ŗ ř ś ŝ ş š ș ṣ ß ţ ť ț ṭ ṱ þ ù ú û ü ũ ū ŭ ů ű ų ư ụ ủ ứ ừ ử ữ ự ŵ ẁ ẃ ẅ ý ÿ ŷ ƴ ỳ ỵ ỷ ỹ ź ż ž ẓ ĳ".split(" ")
+    const numbersSymbols = "0 1 2 3 4 5 6 7 8 9 ª º ¹ ² ³ ¼ ½ ¾ & ( [ { , ; : . … - ‘ ’ “ ” ‚ „ ‹ › · – — • « » ) ] } ! ¡ ? ¿ / ⁄ \\ | ¦ _ ' \" ʼ @ © ® ™ § ¶ † ‡ * # % ‰ + − ± × ÷ = < > ¬ ~ ° ≈ ≠ ≥ ≤ ∞ µ $ ¢ £ ¥ € ¤ ฿ ₩ ₪ ₹ ₽".split(" ")
+
+    const escapes = { "&": "&amp;", "<": "&lt;", ">": "&gt;" }
+
+    function renderGrid(containerSelector, items) {
+      const container = document.querySelector(containerSelector)
+      container.innerHTML = items.map(item => `<li>${item.replace(/[&<>]/g, c => escapes[c])}</li>`).join('')
+    }
+
+    renderGrid('.glyph-grid.basic-latin', basic)
+    renderGrid('.glyph-grid.extended-latin', extended)
+    renderGrid('.glyph-grid.numbers-punctuation-symbols', numbersSymbols)
+  </script>
+
+  <script type="text/javascript">
+      fitText(document.querySelector('header h1'), 0.4)
+      fitText(document.querySelector('.sample.volcanoes'), 2.15, { minFontSize: 24 })
+      fitText(document.querySelector('.sample.road-signs'), 1.55, { minFontSize: 28 })
+      fitText(document.querySelector('.sample.ingredients'), 0.75)
+      fitText(document.querySelector('.sample.cities'), 1.1)
+
+      const fonts = [
+        {
+            "name": "Reyk",
+            "files": [
+                "./Reyk-VF.woff2",
+            ],
+            "instances": [
+                "wght 100|Thin",
+                "wght 100,slnt -9|Thin Italic",
+                "wght 200|ExtraLight",
+                "wght 200,slnt -9|ExtraLight Italic",
+                "wght 300|Light",
+                "wght 300,slnt -9|Light Italic",
+                "wght 400|Regular",
+                "wght 400,slnt -9|Italic",
+                "wght 500|Medium",
+                "wght 500,slnt -9|Medium Italic",
+                "wght 600|SemiBold",
+                "wght 600,slnt -9|SemiBold Italic",
+                "wght 700|Bold",
+                "wght 700,slnt -9|Bold Italic",
+                "wght 800|ExtraBold",
+                "wght 800,slnt -9|ExtraBold Italic",
+                "wght 900|Black",
+                "wght 900,slnt -9|Black Italic"
+            ],
+            "language": "en-us",
+        },
+    ]
+    const fs = new Fontsampler(document.getElementById('sampler'), fonts, {
+      order: ["tester", ["fontfamily", "variation", "fontsize"]],
+      ui: {
+          fontfamily: {
+              "init": "Regular",
+              "label": "Style"
+          },
+          fontsize: {
+              min: 6,
+              max: 196,
+              init: 24,
+          },
+          variation: {
+              axes: [{
+                  tag: "wght",
+                  init: 400,
+                  min: 100,
+                  max: 900,
+                  step: 10,
+                  label: "Weight"
+              }]
+          },
+      }
+    })
+    FontsamplerSkin(fs)
+    fs.init()
+  </script>
+</body>
+</html>

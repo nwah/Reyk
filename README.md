@@ -6,12 +6,17 @@
 
 Reyk is a typeface family by Noah Burney. Large x-height makes it suitable for use at small sizes, but with enough character to be interesting at display sizes.
 
+## Minisite
+
+For an interactive demo and to see the full set of glyphs, visit the [Reyk minisite](https://noahburney.xyz/reyk).
+
 ## Repository layout
 
 - `sources/` currently contains one editable Glyphs source (`Reyk.glyphs`) and kerning notes. The other source files have been removed from this contribution folder.
 - `fonts/ttf/` and `fonts/otf/` contain the static fonts, `fonts/variable/` the variable fonts, and `fonts/woff/` and `fonts/woff2/` web versions of all the TTFs.
 - `scripts/audit_sources.py` performs a read-only inventory and consistency audit.
 - `documentation/` is reserved for specimens, process notes, and asset credits.
+- `minisite/` contains the demo site. Its `Reyk-VF.woff2` is a copy of `fonts/woff2/Reyk[slnt,wght].woff2`; update it after rebuilding the fonts.
 
 ## Source selection and build
 

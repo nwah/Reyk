@@ -109723,7 +109723,7 @@ key = copyrights;
 values = (
 {
 language = dflt;
-value = "Copyright 2027 The Reyk Project Authors (https://github.com/nwah/Reyk)";
+value = "Copyright 2026 The Reyk Project Authors (https://github.com/nwah/Reyk)";
 }
 );
 },
