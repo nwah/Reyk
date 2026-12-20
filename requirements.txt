@@ -1,0 +1,7 @@
+# Install in a dedicated virtual environment; versions will be pinned after the
+# first reproducible build and QA pass.
+fontmake
+fontbakery
+fonttools[woff]
+glyphsLib
+gftools

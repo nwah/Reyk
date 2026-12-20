@@ -1,0 +1,15 @@
+[project]
+name = "reyk-font-build"
+version = "0.1.0"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "brotli==1.2.1",
+    "fontmake==3.12.2",
+    "fonttools==4.65.0; python_full_version < '3.11'",
+    "fonttools==4.69.1; python_full_version >= '3.11'",
+    "pyclipper==1.4.0",
+    "typst==0.15.2",
+]
+
+[tool.uv]
+package = false

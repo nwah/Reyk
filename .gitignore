@@ -1,0 +1,13 @@
+.DS_Store
+venv/
+env/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*(Autosave)*
+*(Autosaved)*
+master_ufo/
+instance_ttf/
+master_ttf_interpolatable/
+/qa/
