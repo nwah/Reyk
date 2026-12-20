@@ -52,6 +52,7 @@ code = "languagesystem DFLT dflt;
 
 languagesystem latn dflt;
 languagesystem latn AZE;
+languagesystem latn CAT;
 languagesystem latn CRT;
 languagesystem latn KAZ;
 languagesystem latn TAT;
@@ -140,6 +141,13 @@ lookup locl_latn_3 {
 	sub iacute j' by jacute;
 	sub Iacute J' by Jacute;
 } locl_latn_3;
+
+lookup locl_latn_4 {
+	script latn;
+	language CAT;
+	sub l periodcentered' l by periodcentered.loclCAT;
+	sub L periodcentered' L by periodcentered.loclCAT.case;
+} locl_latn_4;
 ";
 tag = locl;
 },
@@ -80216,6 +80224,150 @@ metricRight = "=period";
 unicode = 183;
 },
 {
+glyphname = periodcentered.loclCAT;
+lastChange = "2026-12-20 12:00:00 +0000";
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+alignment = -1;
+pos = (-61,596);
+ref = period;
+}
+);
+width = 66;
+},
+{
+layerId = "A54C8EDC-8027-4651-85F1-623A383E0641";
+shapes = (
+{
+alignment = -1;
+pos = (-57,463);
+ref = period;
+}
+);
+width = 422;
+},
+{
+layerId = "6199194C-9A02-4DA9-8F81-A060EAE1F2C4";
+shapes = (
+{
+alignment = -1;
+pos = (-144,532);
+ref = period;
+}
+);
+width = 252;
+},
+{
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+pos = (-155,596);
+ref = period;
+}
+);
+width = 66;
+},
+{
+layerId = m005;
+shapes = (
+{
+alignment = -1;
+pos = (-60,532);
+ref = period;
+}
+);
+width = 252;
+},
+{
+layerId = m006;
+shapes = (
+{
+alignment = -1;
+pos = (16,463);
+ref = period;
+}
+);
+width = 422;
+}
+);
+},
+{
+glyphname = periodcentered.loclCAT.case;
+lastChange = "2026-12-20 12:00:00 +0000";
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+alignment = -1;
+pos = (-115,672);
+ref = period;
+}
+);
+width = 33;
+},
+{
+layerId = "A54C8EDC-8027-4651-85F1-623A383E0641";
+shapes = (
+{
+alignment = -1;
+pos = (-479,532);
+ref = period;
+}
+);
+width = 211;
+},
+{
+layerId = "6199194C-9A02-4DA9-8F81-A060EAE1F2C4";
+shapes = (
+{
+alignment = -1;
+pos = (-396,591);
+ref = period;
+}
+);
+width = 126;
+},
+{
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+pos = (-221,672);
+ref = period;
+}
+);
+width = 33;
+},
+{
+layerId = m005;
+shapes = (
+{
+alignment = -1;
+pos = (-302,591);
+ref = period;
+}
+);
+width = 126;
+},
+{
+layerId = m006;
+shapes = (
+{
+alignment = -1;
+pos = (-395,532);
+ref = period;
+}
+);
+width = 211;
+}
+);
+},
+{
 glyphname = bullet;
 kernLeft = dotleft;
 kernRight = dotright;
@@ -109884,5 +110036,5 @@ Symbol = {
 };
 };
 versionMajor = 1;
-versionMinor = 0;
+versionMinor = 1;
 }
