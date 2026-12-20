@@ -76,6 +76,10 @@ The build currently produces 18 static TTFs, 18 static OTFs, the Google Fonts va
 - Review Google Fonts naming, metadata, glyph coverage, vertical metrics, and outlines.
 - Add a project description, specimen image, build instructions, and release/version history.
 
+## AI Disclosure
+
+AI usage has been limited to setting up post-production scripts and quality checks. No AI was used in the design or drawing of this typeface.
+
 ## Credits
 
 - Noah Burney — designer. Contact: noah.burney@gmail.com
