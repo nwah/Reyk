@@ -30,6 +30,16 @@ Build the named static TTFs and OTFs and the variable TTFs with:
 
 The build uses `uv.lock` with Python 3.12 and pinned Fontmake dependencies. It writes the Google Fonts variable pair (`Reyk[wght].ttf` and `Reyk-Italic[wght].ttf`) and a single variable font with weight and slant axes (`Reyk[slnt,wght].ttf`, not part of the Google Fonts submission) to `fonts/variable/`, and static instances to `fonts/ttf/` and `fonts/otf/`. WOFF and WOFF2 versions of every static and variable TTF go to `fonts/woff/` and `fonts/woff2/`. `uv sync --locked` installs exactly the locked dependency graph; update the lock intentionally when changing build tools.
 
+## Release zip
+
+After building the fonts, package them with the license as `dist/Reyk-<version>.zip` with:
+
+```sh
+./scripts/build_release.sh
+```
+
+It stops if the built fonts do not match the version in `sources/Reyk.glyphs`.
+
 ## Specimen image
 
 After building the fonts, render `documentation/specimen.typ` to `documentation/specimen.png` (2048 × 1024) with:
